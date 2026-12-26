@@ -1,0 +1,4 @@
+[
+  {"id": 1, "nome": "Dom Casmurro", "preco": 39.9, "autor": "Machado de Assis", "status": "lido", "nota": 5, "dataLeitura": "2026-03-10"},
+  {"id": 2, "nome": "Vidas Secas", "preco": 34.5, "autor": "Graciliano Ramos", "status": "quero_ler", "nota": null, "dataLeitura": null}
+]

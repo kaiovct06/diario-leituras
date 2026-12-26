@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nome": "Integrante 1",
+    "email": "int1@exemplo.com",
+    "senha": "teste123"
+  },
+  {
+    "id": 2,
+    "nome": "Integrante 2",
+    "email": "int2@exemplo.com",
+    "senha": "teste123"
+  },
+  {
+    "id": 3,
+    "nome": "Integrante 3",
+    "email": "int3@exemplo.com",
+    "senha": "teste123"
+  },
+  {
+    "id": 4,
+    "nome": "Integrante 4",
+    "email": "int4@exemplo.com",
+    "senha": "teste123"
+  },
+  {
+    "id": 5,
+    "nome": "Integrante 5",
+    "email": "int5@exemplo.com",
+    "senha": "teste123"
+  }
+]
