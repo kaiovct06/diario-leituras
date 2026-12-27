@@ -8,7 +8,7 @@ API em Python/Flask para catalogar livros lidos e que se quer ler, com notas e o
 2. (nome completo)
 3. (nome completo)
 4. (nome completo)
-5. (Luiz Eduardo Bezerra Aguiar)
+5. Luiz Eduardo Bezerra Aguiar
 
 ## Como rodar
 
