@@ -7,7 +7,7 @@ API em Python/Flask para catalogar livros lidos e que se quer ler, com notas e o
 1. Kaio Victor de Lima Ribeiro
 2. (nome completo)
 3. (nome completo)
-4. (nome completo)
+4. Jonas de Carvalho Duarte
 5. Luiz Eduardo Bezerra Aguiar
 
 ## Como rodar
